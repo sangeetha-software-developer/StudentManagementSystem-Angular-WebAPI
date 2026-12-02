@@ -1,0 +1,87 @@
+.sidebar
+{
+    background-color: #102b50;
+    color:white;
+    min-height: 100vh;
+}
+
+.sidebar h3
+{
+    font-weight: bold;
+}
+
+.sidebar .nav-link
+{
+    color:white;
+    padding: 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link:active
+{
+    background-color: #1769d2;
+}
+
+.main-content
+{
+    background-color: #f4f7fc;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-content h1
+{
+  color: #102b50;
+  font-weight: bold;
+}
+
+.card
+{
+    border: none;
+    border-radius: 10px;
+}
+
+.card-header
+{
+    padding: 15px 20px;
+    border-radius: 10px 10px 0 0;
+    background-color: white;
+}
+
+.card-body
+{
+    padding: 25px;
+}
+
+.form-label
+{
+  font-weight: 600;
+  color: #102b50;
+}
+
+.form-control,.form-select
+{
+    border-radius: 6px;
+    padding: 10px;
+}
+
+
+
+.table {
+  vertical-align: middle;
+}
+
+.table th {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table td {
+  white-space: nowrap;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
