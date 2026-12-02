@@ -1,27 +1,58 @@
-# StudentManagementSystem
+# Student Management System
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+## Project Description
+A Student Management System developed using Angular, ASP.NET Core Web API and SQL Server. This application helps manage student records through a simple and user-friendly interface.
 
-## Development server
+## Technologies Used
+- Frontend: Angular
+- Backend: ASP.NET Core Web API
+- Database: SQL Server
+- Language: TypeScript, C#
+- UI Framework: Bootstrap
+- IDE: Visual Studio Code, Visual Studio 2022
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Features
+- Display all student records
+- Add new student
+- Update student details
+- Delete student records
+- Search student by ID
+- Reset search
+- Clear registration form
+- Edit existing student details
 
-## Code scaffolding
+## Student Details
+- Student ID
+- Student Name
+- Course
+- Fees
+- Mobile Number
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## API Integration
+The Angular application communicates with ASP.NET Core Web API.
 
-## Build
+API Base URL:
+`https://localhost:7104/api/Student`
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## How to Run the Project
 
-## Running unit tests
+1. Clone or download this repository.
+2. Open the project in Visual Studio Code.
+3. Open the terminal.
+4. Install dependencies:
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+   `npm install`
 
-## Running end-to-end tests
+5. Start the Angular application:
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+   `ng serve`
 
-## Further help
+6. Open `http://localhost:4200` in your browser.
+7. Run the ASP.NET Core Web API separately and ensure SQL Server is configured.
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## Database
+SQL Server is used to store student information.
+
+---
+**Project:** Student Management System  
+**Developer:** Sangeetha
